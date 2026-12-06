@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RunTrace — watch algorithms and systems run, one step at a time</title>
+<meta name="description" content="RunTrace: 10 interactive step-by-step lessons on algorithms and system design. Every animation is produced by a real algorithm running on the inputs you choose.">
+<meta name="theme-color" content="#0c1320">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="burger" id="burger" aria-label="Toggle lesson list">☰</button>
+  <a class="brand" href="#home"><span class="logo">▶</span><span>RunTrace<small>watch it run, one step at a time</small></span></a>
+  <span class="sp"></span>
+  <div class="prog" title="Answer each lesson's quiz correctly to complete it"><span id="progtxt">0 / 10 complete</span><span class="bar"><i id="progbar"></i></span></div>
+</header>
+<div class="shell">
+  <nav class="side" id="side" aria-label="Lessons"></nav>
+  <main id="main"><noscript>This site needs JavaScript to run the simulations.</noscript></main>
+</div>
+<script src="lessons.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>
