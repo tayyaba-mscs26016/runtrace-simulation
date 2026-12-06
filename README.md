@@ -1,5 +1,7 @@
 # RunTrace — interactive simulation website
 
+**Live demo:** https://tayyaba-mscs26016.github.io/runtrace-simulation/
+
 Step-by-step interactive lessons on algorithms and system design. Every animation is a recorded run of a real algorithm on the input you choose.
 
 ## Run it
